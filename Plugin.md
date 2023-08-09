@@ -1,19 +1,19 @@
 # Introduction
-Every update you'll have to sync your plugins on Blender and/or Unreal Engine. Thankfully it's super easy to do it nowadays so just follow these instructions
+Every update you'll have to sync your plugins on Blender and/or Unreal Engine. Thankfully it's super easy to do with the built in sync feature so just follow these instructions.
 
 ---
 
 ### Blender
 
-> * Navigate to the plugin tab and click Blender
->
->   <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/pluginTab.png?raw=true" alt="Plugin Tab">
->
-> * Enable the Blender versions that need to be updated.
->
->   <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/syncBlender.png?raw=true" alt="Sync Blender">
->
-> * Press Sync
+* Navigate to the plugin tab and click Blender
+
+   <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/pluginTab.png?raw=true" alt="Plugin Tab">
+
+* Enable the Blender versions that need to be updated.
+
+   <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/syncBlender.png?raw=true" alt="Sync Blender">
+
+* Press Sync
 
 
 > * Open Blender
