@@ -7,7 +7,7 @@ Every update you'll have to sync your plugins on Blender and/or Unreal Engine. T
 
 * Navigate to the plugin tab and click Blender
 
-   <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/pluginTab.png?raw=true" alt="Plugin Tab">
+   ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/50e4e358-7117-4455-9cf1-7b0e3baae070)
 
 * Enable the Blender versions that need to be updated.
 
