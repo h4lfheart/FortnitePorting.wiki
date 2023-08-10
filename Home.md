@@ -5,8 +5,8 @@ Welcome to the FortnitePorting Wiki! Any questions or common issues you may be h
 * [Frequently Asked Questions (FAQ)](https://github.com/halfuwu/FortnitePorting/wiki/FAQ)
 
 ## Plugin
-* [Blender](https://github.com/halfuwu/FortnitePorting/wiki/Plugin-Blender)
-* [Unreal Engine](https://github.com/halfuwu/FortnitePorting/wiki/Plugin-Unreal)
+* [Blender](https://github.com/halfuwu/FortnitePorting/wiki/Blender-Plugin)
+* [Unreal Engine](https://github.com/halfuwu/FortnitePorting/wiki/Unreal-Plugin)
 
 ## Troubleshooting
 * [Common Errors]()
