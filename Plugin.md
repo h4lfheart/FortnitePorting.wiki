@@ -24,6 +24,6 @@ Every update you'll have to sync your plugins on Blender and/or Unreal Engine. T
 
 * Type **Fortnite Porting** in the search bar and enable the addon
 
-    <img src="https://github.com/halfuwu/FortnitePorting/blob/master/.github/images/enableBlender.png?raw=true" alt="Enable Addon">
+    ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/f492688c-588a-4cd7-9919-789ac62595fb)
 
 * Restart Blender
