@@ -5,7 +5,7 @@ Every update you'll have to sync your plugins on Blender and/or Unreal Engine. T
 
 ### Blender
 
-* Navigate to the plugin tab and click Blender
+* Navigate to the plugin tab and click Blender.
 
    ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/50e4e358-7117-4455-9cf1-7b0e3baae070)
 
@@ -13,13 +13,14 @@ Every update you'll have to sync your plugins on Blender and/or Unreal Engine. T
 
    ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/8c383b53-4218-4b03-8feb-b07d30caa92f)
 
-* Press Sync
+* Press the Sync button.
+* Restart Blender if it is open.
 
-#### First-Time Installation
+#### First-Time Installation Only
 * Open Blender
 * Navigate to the add-ons tab located in preferences
 
-   <img src="https://docs.blender.org/manual/en/latest/_images/editors_preferences_section_addons.png" alt="Addon Tab" height=260 width=330>
+   ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/eb02760b-0127-4407-8935-e66eb7944702)
 
 * Type **Fortnite Porting** in the search bar and enable the addon
 
