@@ -1,4 +1,4 @@
-Welcome to the FortnitePorting Wiki!
+Welcome to the FortnitePorting Wiki! Any questions or common issues you may be having are answered here.
 
 ## General
 * [Getting Started](https://github.com/halfuwu/FortnitePorting/wiki/Getting-Started)
