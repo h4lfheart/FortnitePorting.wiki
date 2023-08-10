@@ -3,6 +3,7 @@ Welcome to the FortnitePorting Wiki! Any questions or common issues you may be h
 ## General
 * [Getting Started](https://github.com/halfuwu/FortnitePorting/wiki/Getting-Started)
 * [Frequently Asked Questions (FAQ)](https://github.com/halfuwu/FortnitePorting/wiki/FAQ)
+* [Application Settings](https://github.com/halfuwu/FortnitePorting/wiki/Settings)
 
 ## Plugin
 * [Blender](https://github.com/halfuwu/FortnitePorting/wiki/Blender-Plugin)
