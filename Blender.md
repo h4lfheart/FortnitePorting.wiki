@@ -5,7 +5,7 @@
 * Flip the switch on the Blender versions that you would like to update the plugin for.
 
 ![image](https://github.com/halfuwu/FortnitePorting/assets/69497698/7e2af30c-df4d-40d8-b5d5-4aaa932128c4)
-* Press the sync button in the bottom-left corner.
+* Press the sync button in the bottom-right corner.
 * If this is your first time using FortnitePorting, please follow the directions below. Otherwise, restart Blender and you will have an up-to-date plugin!
 
 ## Enabling the Plugin
